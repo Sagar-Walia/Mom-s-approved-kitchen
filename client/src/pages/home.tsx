@@ -8,7 +8,7 @@ import FloatingWhatsApp from "@/components/floating-whatsapp";
 
 export default function Home() {
   return (
-    <div className="font-body bg-warm-orange-50">
+    <div className="font-body bg-warm-orange-50 overflow-x-hidden">
       <Navigation />
       <HeroSection />
       <MenuSection />

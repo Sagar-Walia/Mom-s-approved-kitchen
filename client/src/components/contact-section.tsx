@@ -1,12 +1,13 @@
+import { MapPin, Phone, Mail, Download, Navigation as NavigationIcon } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
+
+const ADDRESS = "Swarna Bhavan, 132, KVP Nagar, Singapura, Bengaluru, Karnataka 560097, India";
+const MAP_EMBED_SRC = `https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed`;
+
 export default function ContactSection() {
   const handleWhatsAppMessage = () => {
     const message = "Hello! I'd like to place an order";
-    const whatsappUrl = `https://wa.me/918095053609?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, "_blank");
-  };
-
-  const handleMenuDownload = () => {
-    window.open("/menu-pdf", "_blank");
+    window.open(`https://wa.me/918095053609?text=${encodeURIComponent(message)}`, "_blank");
   };
 
   const handleDirections = () => {
@@ -14,55 +15,55 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-16 bg-white">
+    <section id="contact" className="py-20 bg-white">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-display font-bold text-gray-800 mb-4">
-            Contact & Location
+        <div className="text-center mb-14">
+          <span className="inline-block text-warm-orange-600 font-semibold text-sm tracking-wide uppercase mb-3">
+            Get In Touch
+          </span>
+          <h2 className="text-4xl md:text-5xl font-display font-extrabold text-gray-900 mb-4">
+            Contact &amp; Location
           </h2>
-          <p className="text-xl text-gray-600">
+          <p className="text-lg text-gray-600">
             Visit us today and taste the difference love makes
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12">
+        <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto items-start">
           {/* Contact Information */}
           <div>
-            <h3 className="text-2xl font-display font-bold text-gray-800 mb-6">
-              Get in Touch
-            </h3>
-
-            <div className="space-y-6 mb-8">
-              <div className="flex items-start space-x-4">
-                <i className="fas fa-map-marker-alt text-warm-orange-600 text-xl mt-1"></i>
+            <div className="space-y-5 mb-8">
+              <div className="flex items-start gap-4 bg-gray-50 rounded-2xl p-5">
+                <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-warm-orange-100 text-warm-orange-600 shrink-0">
+                  <MapPin size={20} />
+                </span>
                 <div>
-                  <h4 className="font-semibold text-gray-800 mb-1">Address</h4>
-                  <p className="text-gray-600">
-                    Swarna Bhavan, 132, KVP Nagar, Singapura, Bengaluru, Karnataka 560097, India
-                  </p>
+                  <h4 className="font-semibold text-gray-900 mb-1">Address</h4>
+                  <p className="text-gray-600 text-sm leading-relaxed">{ADDRESS}</p>
                 </div>
               </div>
 
-              <div className="flex items-start space-x-4">
-                <i className="fas fa-phone text-warm-orange-600 text-xl mt-1"></i>
+              <div className="flex items-start gap-4 bg-gray-50 rounded-2xl p-5">
+                <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-brand-green-50 text-brand-green-600 shrink-0">
+                  <Phone size={20} />
+                </span>
                 <div>
-                  <h4 className="font-semibold text-gray-800 mb-1">Phone</h4>
-                  <a
-                    href="tel:+918095053609"
-                    className="text-warm-orange-600 hover:text-warm-orange-700"
-                  >
+                  <h4 className="font-semibold text-gray-900 mb-1">Phone</h4>
+                  <a href="tel:+918095053609" className="text-warm-orange-600 hover:text-warm-orange-700 text-sm font-medium">
                     +91 8095053609
                   </a>
                 </div>
               </div>
 
-              <div className="flex items-start space-x-4">
-                <i className="fas fa-envelope text-warm-orange-600 text-xl mt-1"></i>
+              <div className="flex items-start gap-4 bg-gray-50 rounded-2xl p-5">
+                <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-brand-yellow-50 text-brand-yellow-600 shrink-0">
+                  <Mail size={20} />
+                </span>
                 <div>
-                  <h4 className="font-semibold text-gray-800 mb-1">Email</h4>
+                  <h4 className="font-semibold text-gray-900 mb-1">Email</h4>
                   <a
                     href="mailto:momsapprovedkitchen@gmail.com"
-                    className="text-warm-orange-600 hover:text-warm-orange-700"
+                    className="text-warm-orange-600 hover:text-warm-orange-700 text-sm font-medium"
                   >
                     momsapprovedkitchen@gmail.com
                   </a>
@@ -71,41 +72,47 @@ export default function ContactSection() {
             </div>
 
             {/* Action Buttons */}
-            <div className="space-y-4">
+            <div className="space-y-3">
               <button
                 onClick={handleWhatsAppMessage}
-                className="block w-full bg-green-500 hover:bg-green-600 text-white text-center py-3 rounded-lg font-semibold transition-colors duration-300"
+                className="flex items-center justify-center gap-2 w-full bg-brand-green-500 hover:bg-brand-green-600 text-white py-3.5 rounded-xl font-semibold transition-colors duration-300"
               >
-                <i className="fab fa-whatsapp mr-2"></i>Send WhatsApp Message
+                <FaWhatsapp size={18} />
+                Send WhatsApp Message
               </button>
 
-              <button
-                onClick={handleMenuDownload}
-                className="block w-full bg-warm-orange-600 hover:bg-warm-orange-700 text-white text-center py-3 rounded-lg font-semibold transition-colors duration-300"
+              <a
+                href="/menu.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 w-full bg-warm-orange-600 hover:bg-warm-orange-700 text-white py-3.5 rounded-xl font-semibold transition-colors duration-300"
               >
-                <i className="fas fa-download mr-2"></i>Download Menu PDF
-              </button>
+                <Download size={18} />
+                Download Menu PDF
+              </a>
             </div>
           </div>
 
           {/* Map Section */}
           <div>
-            <h3 className="text-2xl font-display font-bold text-gray-800 mb-6">
-              Find Us
-            </h3>
-            
-            <div className="bg-gray-200 rounded-lg h-48 flex items-center justify-center mb-4">
-              <div className="text-center text-gray-600">
-                <i className="fas fa-map text-4xl mb-2"></i>
-                <p>Interactive map will be displayed here</p>
-              </div>
+            <div className="rounded-3xl overflow-hidden shadow-lg h-72 md:h-80 mb-4 border border-gray-100">
+              <iframe
+                src={MAP_EMBED_SRC}
+                title="Mom's Approved Kitchen location"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
 
             <button
               onClick={handleDirections}
-              className="block w-full bg-blue-600 hover:bg-blue-700 text-white text-center py-3 rounded-lg font-semibold transition-colors duration-300"
+              className="flex items-center justify-center gap-2 w-full bg-gray-900 hover:bg-gray-800 text-white py-3.5 rounded-xl font-semibold transition-colors duration-300"
             >
-              <i className="fas fa-directions mr-2"></i>Get Directions
+              <NavigationIcon size={18} />
+              Get Directions
             </button>
           </div>
         </div>
