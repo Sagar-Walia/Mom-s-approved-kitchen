@@ -18,7 +18,7 @@ export default function ContactSection() {
     <section id="contact" className="py-20 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-14">
-          <span className="inline-block text-warm-orange-600 font-semibold text-sm tracking-wide uppercase mb-3">
+          <span className="inline-block text-brand-blue-600 font-semibold text-sm tracking-wide uppercase mb-3">
             Get In Touch
           </span>
           <h2 className="text-4xl md:text-5xl font-display font-extrabold text-gray-900 mb-4">
@@ -34,7 +34,7 @@ export default function ContactSection() {
           <div>
             <div className="space-y-5 mb-8">
               <div className="flex items-start gap-4 bg-gray-50 rounded-2xl p-5">
-                <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-warm-orange-100 text-warm-orange-600 shrink-0">
+                <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-brand-blue-100 text-brand-blue-600 shrink-0">
                   <MapPin size={20} />
                 </span>
                 <div>
@@ -49,7 +49,7 @@ export default function ContactSection() {
                 </span>
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-1">Phone</h4>
-                  <a href="tel:+918095053609" className="text-warm-orange-600 hover:text-warm-orange-700 text-sm font-medium">
+                  <a href="tel:+918095053609" className="text-brand-blue-600 hover:text-brand-blue-700 text-sm font-medium">
                     +91 8095053609
                   </a>
                 </div>
@@ -63,7 +63,7 @@ export default function ContactSection() {
                   <h4 className="font-semibold text-gray-900 mb-1">Email</h4>
                   <a
                     href="mailto:momsapprovedkitchen@gmail.com"
-                    className="text-warm-orange-600 hover:text-warm-orange-700 text-sm font-medium"
+                    className="text-brand-blue-600 hover:text-brand-blue-700 text-sm font-medium"
                   >
                     momsapprovedkitchen@gmail.com
                   </a>
@@ -85,7 +85,7 @@ export default function ContactSection() {
                 href="/menu.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 w-full bg-warm-orange-600 hover:bg-warm-orange-700 text-white py-3.5 rounded-xl font-semibold transition-colors duration-300"
+                className="flex items-center justify-center gap-2 w-full bg-brand-blue-600 hover:bg-brand-blue-700 text-white py-3.5 rounded-xl font-semibold transition-colors duration-300"
               >
                 <Download size={18} />
                 Download Menu PDF
@@ -109,7 +109,7 @@ export default function ContactSection() {
 
             <button
               onClick={handleDirections}
-              className="flex items-center justify-center gap-2 w-full bg-gray-900 hover:bg-gray-800 text-white py-3.5 rounded-xl font-semibold transition-colors duration-300"
+              className="flex items-center justify-center gap-2 w-full bg-brand-blue-900 hover:bg-brand-blue-800 text-white py-3.5 rounded-xl font-semibold transition-colors duration-300"
             >
               <NavigationIcon size={18} />
               Get Directions

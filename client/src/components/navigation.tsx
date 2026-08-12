@@ -49,11 +49,11 @@ export default function Navigation() {
             <img
               src={logo}
               alt="Mom's Approved Kitchen Logo"
-              className="w-11 h-11 rounded-full object-cover ring-2 ring-warm-orange-100"
+              className="w-11 h-11 rounded-full object-cover ring-2 ring-brand-blue-100"
             />
             <span className="text-xl font-display font-bold text-gray-900 leading-tight text-left">
               Mom's Approved
-              <span className="block text-warm-orange-600">Kitchen</span>
+              <span className="block text-brand-blue-600">Kitchen</span>
             </span>
           </button>
 
@@ -63,7 +63,7 @@ export default function Navigation() {
               <button
                 key={link.id}
                 onClick={() => smoothScroll(link.id)}
-                className="font-medium text-gray-700 hover:text-warm-orange-600 transition-colors duration-200"
+                className="font-medium text-gray-700 hover:text-brand-blue-600 transition-colors duration-200"
               >
                 {link.label}
               </button>
@@ -101,7 +101,7 @@ export default function Navigation() {
               <button
                 key={link.id}
                 onClick={() => smoothScroll(link.id)}
-                className="block w-full text-left px-2 py-2.5 rounded-lg font-medium text-gray-700 hover:bg-warm-orange-50 hover:text-warm-orange-600 transition-colors duration-200"
+                className="block w-full text-left px-2 py-2.5 rounded-lg font-medium text-gray-700 hover:bg-brand-blue-50 hover:text-brand-blue-600 transition-colors duration-200"
               >
                 {link.label}
               </button>

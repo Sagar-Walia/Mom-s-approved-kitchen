@@ -19,11 +19,11 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-gradient-to-b from-warm-orange-50 via-white to-white"
+      className="relative overflow-hidden bg-gradient-to-b from-cream-100 via-cream-50 to-cream-50"
     >
       {/* Decorative blobs */}
       <div className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-yellow-100 opacity-60 blur-3xl" />
-      <div className="pointer-events-none absolute -bottom-32 -left-24 w-96 h-96 rounded-full bg-warm-orange-100 opacity-70 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-32 -left-24 w-96 h-96 rounded-full bg-brand-blue-100 opacity-70 blur-3xl" />
 
       <div className="relative container mx-auto px-4 py-16 md:py-24">
         <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -37,7 +37,7 @@ export default function HeroSection() {
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-extrabold text-gray-900 leading-[1.1] mb-6">
               Food that tastes
               <br />
-              like <span className="text-warm-orange-600 highlight-underline">home</span>.
+              like <span className="text-brand-blue-600 highlight-underline">home</span>.
             </h1>
 
             <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-8 max-w-lg mx-auto md:mx-0">
@@ -48,7 +48,7 @@ export default function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start mb-10">
               <button
                 onClick={() => smoothScroll("menu")}
-                className="inline-flex items-center justify-center gap-2 bg-warm-orange-600 hover:bg-warm-orange-700 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg shadow-warm-orange-600/20"
+                className="inline-flex items-center justify-center gap-2 bg-brand-blue-600 hover:bg-brand-blue-700 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg shadow-brand-blue-600/20"
               >
                 <UtensilsCrossed size={20} />
                 View Our Menu
@@ -70,7 +70,7 @@ export default function HeroSection() {
                 Fresh Daily
               </span>
               <span className="inline-flex items-center gap-2 text-sm font-medium text-gray-700">
-                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-warm-orange-50 text-warm-orange-600">
+                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-brand-blue-50 text-brand-blue-600">
                   <ChefHat size={16} />
                 </span>
                 100% Home-Style
@@ -86,7 +86,7 @@ export default function HeroSection() {
 
           {/* Right: photo collage */}
           <div className="relative mx-auto max-w-md md:max-w-none">
-            <div className="absolute inset-6 rounded-[3rem] bg-warm-orange-200/60 blur-2xl -z-10" />
+            <div className="absolute inset-6 rounded-[3rem] bg-brand-blue-200/60 blur-2xl -z-10" />
 
             <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl aspect-[4/5]">
               <img
@@ -105,7 +105,7 @@ export default function HeroSection() {
             </div>
 
             <div className="absolute -top-4 -right-2 sm:right-4 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3">
-              <span className="flex items-center justify-center w-10 h-10 rounded-full bg-warm-orange-100 text-warm-orange-600">
+              <span className="flex items-center justify-center w-10 h-10 rounded-full bg-brand-blue-100 text-brand-blue-600">
                 <ChefHat size={20} />
               </span>
               <div className="text-left">

@@ -20,10 +20,10 @@ export default function MenuSection() {
   const filteredItems = menuData.filter((item) => item.category === activeCategory);
 
   return (
-    <section id="menu" className="py-20 bg-warm-orange-50/40">
+    <section id="menu" className="py-20 bg-cream-100/70">
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
-          <span className="inline-block text-warm-orange-600 font-semibold text-sm tracking-wide uppercase mb-3">
+          <span className="inline-block text-brand-blue-600 font-semibold text-sm tracking-wide uppercase mb-3">
             What We Serve
           </span>
           <h2 className="text-4xl md:text-5xl font-display font-extrabold text-gray-900 mb-4">
@@ -43,8 +43,8 @@ export default function MenuSection() {
                 onClick={() => setActiveCategory(cat.id)}
                 className={`whitespace-nowrap px-4 sm:px-6 py-2.5 rounded-full font-semibold text-sm sm:text-base transition-colors duration-300 ${
                   activeCategory === cat.id
-                    ? "bg-warm-orange-600 text-white shadow-md"
-                    : "text-gray-600 hover:bg-warm-orange-50 hover:text-warm-orange-600"
+                    ? "bg-brand-blue-600 text-white shadow-md"
+                    : "text-gray-600 hover:bg-brand-blue-50 hover:text-brand-blue-600"
                 }`}
               >
                 {cat.label}
@@ -67,7 +67,7 @@ export default function MenuSection() {
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />
-                <div className="absolute top-3 right-3 bg-white/95 backdrop-blur px-3 py-1.5 rounded-full font-bold text-warm-orange-600 shadow-sm text-sm">
+                <div className="absolute top-3 right-3 bg-white/95 backdrop-blur px-3 py-1.5 rounded-full font-bold text-brand-blue-600 shadow-sm text-sm">
                   ₹{item.price}
                   <span className="text-xs text-gray-500 font-medium">/{item.weight}</span>
                 </div>
@@ -103,7 +103,7 @@ export default function MenuSection() {
             href="/menu.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-warm-orange-600 hover:bg-warm-orange-700 text-white px-6 py-3 rounded-full font-semibold transition-colors duration-300 shadow-md"
+            className="inline-flex items-center gap-2 bg-brand-blue-600 hover:bg-brand-blue-700 text-white px-6 py-3 rounded-full font-semibold transition-colors duration-300 shadow-md"
           >
             <Download size={18} />
             Download Full Menu PDF

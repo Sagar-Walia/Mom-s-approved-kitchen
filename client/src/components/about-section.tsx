@@ -20,8 +20,8 @@ const VALUES = [
     icon: Heart,
     title: "Made with Love",
     description: "Every dish is prepared with the same care and attention you'd find in a loving home kitchen.",
-    bg: "bg-warm-orange-50",
-    fg: "text-warm-orange-600",
+    bg: "bg-brand-blue-50",
+    fg: "text-brand-blue-600",
   },
 ];
 
@@ -31,13 +31,13 @@ export default function AboutSection() {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto mb-16">
           <div className="order-2 md:order-1 text-center md:text-left">
-            <span className="inline-block text-warm-orange-600 font-semibold text-sm tracking-wide uppercase mb-3">
+            <span className="inline-block text-brand-blue-600 font-semibold text-sm tracking-wide uppercase mb-3">
               About Us
             </span>
             <h2 className="text-4xl md:text-5xl font-display font-extrabold text-gray-900 mb-6 leading-tight">
               A kitchen that
               <br />
-              feels like <span className="text-warm-orange-600 highlight-underline">home</span>
+              feels like <span className="text-brand-blue-600 highlight-underline">home</span>
             </h2>
             <p className="text-lg text-gray-600 leading-relaxed mb-4">
               Mom's Approved Kitchen was born from a simple belief: that the
